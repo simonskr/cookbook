@@ -1,0 +1,1617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fluffy Polish Skillet Pancake (UC-Friendly Sausage Pancake)</title>
+    <meta name="description" content="Fluffy Polish skillet pancake with dry-seared clean-label parówki, peeled deseeded tomato, minced chives, and melted mature cheddar. Whipped egg-white loft, 46.3g protein per serving, and UC-friendly mise en place.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-base: #fbf9f5;
+            --bg-card: #ffffff;
+            --bg-inset: #f3efe6;
+            --text-main: #231c16;
+            --text-muted: #6e645a;
+            --text-light: #94897e;
+            --border-color: #e5ded3;
+            --border-subtle: #eee8de;
+            --amber-warm: #c85a17;
+            --amber-hover: #b04b0f;
+            --amber-light: #fbeee6;
+            --gold-accent: #d97706;
+            --gold-light: #fef3c7;
+            --green-gut: #2d7a4f;
+            --green-light: #e8f5ed;
+            --radius-sm: 8px;
+            --radius-md: 14px;
+            --radius-lg: 20px;
+            --shadow-sm: 0 2px 6px rgba(35, 28, 22, 0.04);
+            --shadow-md: 0 10px 25px rgba(35, 28, 22, 0.06);
+            --shadow-lg: 0 20px 40px rgba(35, 28, 22, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-base);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        /* Recipe Navigation */
+        .recipe-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 1.25rem;
+            padding: 0.5rem 0.25rem;
+        }
+
+        .nav-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--amber-warm);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .nav-back:hover {
+            color: var(--amber-hover);
+            text-decoration: underline;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-link {
+            font-size: 0.82rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            text-decoration: none;
+            padding: 0.3rem 0.7rem;
+            border-radius: var(--radius-sm);
+            transition: all 0.2s;
+        }
+
+        .nav-link:hover {
+            color: var(--amber-warm);
+            background: var(--bg-inset);
+        }
+
+        .nav-link.active {
+            color: var(--amber-warm);
+            font-weight: 700;
+            background: var(--amber-light);
+        }
+
+        .lang-btn:focus-visible,
+        .nav-back:focus-visible,
+        .nav-link:focus-visible,
+        .btn-action:focus-visible {
+            outline: 2px solid var(--amber-warm);
+            outline-offset: 2px;
+        }
+
+        /* Hero Header */
+        .hero {
+            background: linear-gradient(145deg, #ffffff 0%, var(--bg-inset) 100%);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 2.5rem 2.25rem 2.25rem;
+            box-shadow: var(--shadow-md);
+            margin-bottom: 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, var(--gold-accent), var(--amber-warm));
+        }
+
+        .header-top-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .badges-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            padding: 0.35rem 0.8rem;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.02em;
+            text-transform: uppercase;
+        }
+
+        .badge-amber {
+            background-color: var(--amber-light);
+            color: var(--amber-warm);
+        }
+
+        .badge-green {
+            background-color: var(--green-light);
+            color: var(--green-gut);
+        }
+
+        .badge-gold {
+            background-color: var(--gold-light);
+            color: #92400e;
+        }
+
+        .lang-switch {
+            display: inline-flex;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 9999px;
+            padding: 3px;
+            box-shadow: var(--shadow-sm);
+            flex-shrink: 0;
+        }
+
+        .lang-btn {
+            border: none;
+            background: transparent;
+            padding: 0.35rem 0.85rem;
+            min-height: 36px;
+            min-width: 44px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            color: var(--text-muted);
+            border-radius: 9999px;
+            cursor: pointer;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .lang-btn.active {
+            background: var(--amber-warm);
+            color: #ffffff;
+            box-shadow: 0 1px 3px rgba(200, 90, 23, 0.35);
+        }
+
+        .lang-btn:hover:not(.active) {
+            color: var(--amber-warm);
+            background-color: var(--amber-light);
+        }
+
+        h1 {
+            font-family: 'Fraunces', Georgia, serif;
+            font-size: clamp(2rem, 4vw, 2.75rem);
+            font-weight: 700;
+            line-height: 1.15;
+            color: var(--text-main);
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        .polish-subtitle {
+            font-family: 'Fraunces', serif;
+            font-style: italic;
+            font-weight: 400;
+            color: var(--amber-warm);
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .hero-desc {
+            font-size: 1.05rem;
+            color: var(--text-muted);
+            max-width: 780px;
+            margin-bottom: 1.75rem;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 1rem;
+            border-top: 1px solid var(--border-color);
+            padding-top: 1.5rem;
+        }
+
+        .stat-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 1rem;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .stat-val {
+            font-family: 'Fraunces', serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--amber-warm);
+            line-height: 1.2;
+        }
+
+        .stat-lbl {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            margin-top: 0.25rem;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 860px) {
+            .content-grid {
+                grid-template-columns: 1.15fr 0.85fr;
+            }
+        }
+
+        .section-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .section-card h2 {
+            font-family: 'Fraunces', Georgia, serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 1.25rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .layer-title {
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--amber-warm);
+            margin: 1.25rem 0 0.75rem;
+            padding-bottom: 0.25rem;
+            border-bottom: 1px dashed var(--border-color);
+        }
+
+        .layer-title:first-of-type {
+            margin-top: 0;
+        }
+
+        .ingredient-list {
+            list-style: none;
+        }
+
+        .ingredient-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            padding: 0.6rem 0.25rem;
+            border-bottom: 1px solid var(--border-subtle);
+            font-size: 0.95rem;
+            cursor: pointer;
+            user-select: none;
+            transition: opacity 0.2s;
+        }
+
+        .ingredient-item:last-child {
+            border-bottom: none;
+        }
+
+        .ingredient-item.checked {
+            opacity: 0.45;
+            text-decoration: line-through;
+        }
+
+        .ingredient-item input[type="checkbox"] {
+            margin-top: 0.25rem;
+            accent-color: var(--amber-warm);
+            width: 17px;
+            height: 17px;
+            flex-shrink: 0;
+            cursor: pointer;
+        }
+
+        .ing-amount {
+            font-weight: 700;
+            color: var(--text-main);
+            min-width: 96px;
+        }
+
+        .ing-name {
+            color: var(--text-muted);
+            flex: 1;
+        }
+
+        .ing-title {
+            color: var(--text-main);
+            font-weight: 500;
+            display: block;
+        }
+
+        .ing-note {
+            font-size: 0.8rem;
+            color: var(--text-light);
+            display: block;
+            margin-top: 0.1rem;
+        }
+
+        .step-list {
+            list-style: none;
+            counter-reset: step-counter;
+        }
+
+        .step-item {
+            position: relative;
+            padding-left: 3rem;
+            margin-bottom: 1.75rem;
+        }
+
+        .step-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .step-item::before {
+            counter-increment: step-counter;
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 2rem;
+            height: 2rem;
+            background: var(--amber-light);
+            color: var(--amber-warm);
+            font-weight: 700;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            border: 1px solid rgba(200, 90, 23, 0.2);
+        }
+
+        .step-title {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--text-main);
+            margin-bottom: 0.4rem;
+        }
+
+        .step-body {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .step-body p {
+            margin-bottom: 0.5rem;
+        }
+
+        .step-body p:last-child {
+            margin-bottom: 0;
+        }
+
+        .callout-box {
+            background-color: var(--bg-inset);
+            border-left: 4px solid var(--amber-warm);
+            padding: 1rem 1.25rem;
+            border-radius: var(--radius-sm);
+            margin-top: 0.75rem;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .callout-box.green {
+            background-color: var(--green-light);
+            border-left-color: var(--green-gut);
+        }
+
+        .callout-box strong {
+            color: var(--text-main);
+        }
+
+        .science-card {
+            background: linear-gradient(to bottom right, #ffffff, var(--bg-inset));
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+            margin-bottom: 1rem;
+        }
+
+        .science-card:last-child {
+            margin-bottom: 0;
+        }
+
+        .science-title {
+            font-weight: 700;
+            color: var(--amber-warm);
+            font-size: 0.95rem;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .science-body {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            line-height: 1.55;
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+        }
+
+        .matrix-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.86rem;
+            margin-top: 0.75rem;
+        }
+
+        .matrix-table th,
+        .matrix-table td {
+            padding: 0.65rem 0.75rem;
+            border: 1px solid var(--border-subtle);
+            text-align: left;
+            vertical-align: top;
+        }
+
+        .matrix-table th {
+            background-color: var(--bg-inset);
+            font-weight: 600;
+            color: var(--text-main);
+            font-size: 0.76rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        .matrix-table tr:nth-child(even) td {
+            background-color: rgba(243, 239, 230, 0.35);
+        }
+
+        .nutrition-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+        }
+
+        .nutrition-table th {
+            text-align: left;
+            font-size: 0.76rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--text-muted);
+            padding: 0.45rem 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .nutrition-table th:last-child {
+            text-align: right;
+        }
+
+        .nutrition-table td {
+            padding: 0.48rem 0;
+            border-bottom: 1px solid var(--border-subtle);
+            color: var(--text-muted);
+        }
+
+        .nutrition-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .nutrition-table td:last-child {
+            text-align: right;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        .btn-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 1.25rem;
+        }
+
+        .btn-action {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.5rem 1rem;
+            border-radius: var(--radius-sm);
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            border: 1px solid var(--border-color);
+            background: var(--bg-card);
+            color: var(--text-main);
+        }
+
+        .btn-action:hover {
+            background: var(--bg-inset);
+            border-color: var(--amber-warm);
+            color: var(--amber-warm);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 0 1rem;
+            color: var(--text-light);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border-color);
+            margin-top: 2rem;
+        }
+
+        footer a {
+            color: var(--amber-warm);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media print {
+            body {
+                background: white;
+                color: black;
+                padding: 0;
+            }
+            .hero, .section-card, .stat-card {
+                box-shadow: none;
+                border: 1px solid #ccc;
+            }
+            .recipe-nav, .lang-switch, .btn-row, footer {
+                display: none !important;
+            }
+            .content-grid {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Top Navigation Bar -->
+    <nav class="recipe-nav" aria-label="Nawigacja po przepisach / Recipe Navigation">
+        <a href="index.html" class="nav-back" data-i18n="nav_back">← Back to Recipes</a>
+        <div class="nav-links">
+            <a href="cottage_pie.html" class="nav-link" data-i18n="nav_link_cottage">Cottage Pie</a>
+            <a href="freezer_burritos.html" class="nav-link" data-i18n="nav_link_burritos">Freezer Burritos</a>
+            <a href="japanese_curry.html" class="nav-link" data-i18n="nav_link_curry">Japanese Curry</a>
+            <a href="tuna_pasta.html" class="nav-link" data-i18n="nav_link_tuna">Tuna Pasta</a>
+            <a href="placek_z_parowka.html" class="nav-link active" aria-current="page" data-i18n="nav_link_placek">Sausage Pancake</a>
+            <a href="chocolate_mango_tango.html" class="nav-link" data-i18n="nav_link_napoli">🍫 Mango Tango</a>
+            <a href="about.html" class="nav-link" data-i18n="nav_link_about">About</a>
+        </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <header class="hero">
+        <div class="header-top-row">
+            <div class="badges-row">
+                <span class="badge badge-amber" data-i18n="badge_protein">⚡ 46.3g Protein / Serving</span>
+                <span class="badge badge-green" data-i18n="badge_gut">🌿 UC &amp; Sensitive Gut Friendly (WZJG)</span>
+                <span class="badge badge-gold" data-i18n="badge_time">⏱️ ~25m Total</span>
+            </div>
+            <div class="lang-switch" role="group" aria-label="Language Switcher">
+                <button type="button" class="lang-btn active" id="btn-en" onclick="setLanguage('en')" aria-pressed="true">EN</button>
+                <button type="button" class="lang-btn" id="btn-pl" onclick="setLanguage('pl')" aria-pressed="false">PL</button>
+            </div>
+        </div>
+
+        <h1 data-i18n="hero_title">Fluffy Polish Skillet Pancake</h1>
+        <span class="polish-subtitle" data-i18n="hero_subtitle">Whipped Egg-White Loft, Savoury Seared Parówki &amp; Optimal Mise en Place</span>
+        <p class="hero-desc" data-i18n-html="hero_desc">
+            A golden, pillowy Polish skillet pancake upgraded for sensitive guts without losing a bite of nostalgic comfort. Folding whipped egg whites and potato starch into a rested yolk batter gives a light, tender crumb, studded with dry-seared clean-label poultry <em>parówki</em> and finished under a lid with peeled, deseeded tomato, finely minced chives, and melted mature cheddar. Scaled for <strong>2 generous main-meal halves</strong> (or <strong>4 lighter wedges</strong>).
+        </p>
+
+        <!-- Stats Grid -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-val" data-i18n="stat_portions_val">2</div>
+                <div class="stat-lbl" data-i18n="stat_portions_lbl">Generous Servings</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-val" data-i18n="stat_cals_val">~884</div>
+                <div class="stat-lbl" data-i18n="stat_cals_lbl">Calories / Serving</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-val" data-i18n="stat_protein_val">46.3 g</div>
+                <div class="stat-lbl" data-i18n="stat_protein_lbl">Protein / Serving</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-val" data-i18n="stat_fats_val">39.1 g</div>
+                <div class="stat-lbl" data-i18n="stat_fats_lbl">Fats / Serving</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-val" data-i18n="stat_time_val">~25 min</div>
+                <div class="stat-lbl" data-i18n="stat_time_lbl">Prep + Cook</div>
+            </div>
+        </div>
+    </header>
+
+    <div class="content-grid">
+        <!-- Left Column: Ingredients Checklist, Pan Geometry, Macro Ledger -->
+        <div class="left-col">
+            <!-- Checklist Card -->
+            <section class="section-card">
+                <h2 data-i18n="sec_ingredients_title">🛒 Ingredients Checklist</h2>
+                <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.25rem;" data-i18n="sec_ingredients_sub">
+                    Scaled for 2 generous main-meal servings (or 4 lighter wedges) — 2 medium 22–26 cm pancakes or 1 giant 28–30 cm pancake. Click any item to check it off.
+                </p>
+
+                <!-- Layer 1: Fluffy Yolk & Starch Batter -->
+                <div class="layer-title" data-i18n="layer1_title">Layer 1: Fluffy Yolk &amp; Starch Batter</div>
+                <ul class="ingredient-list">
+                    <li class="ingredient-item" onclick="toggleCheck(this, event)">
+                        <input type="checkbox" aria-label="Plain white flour">
+                        <span class="ing-amount" data-i18n="ing_flour_amt">170 g</span>
+                        <div class="ing-name">
+                            <span class="ing-title" data-i18n="ing_flour_name">Plain White Flour (Type 450/500 or White Refined Spelt)</span>
+                            <span class="ing-note" data-i18n="ing_flour_note">Low-residue, zero bran — gentle on sensitive digestion</span>
+                        </div>
+                    </li>
+                    <li class="ingredient-item" onclick="toggleCheck(this, event)">
+                        <input type="checkbox" aria-label="Potato starch">
+                        <span class="ing-amount" data-i18n="ing_starch_amt">30 g</span>
+                        <div class="ing-name">
+                            <span class="ing-title" data-i18n="ing_starch_name">Potato Starch (or Cornstarch)</span>
+                            <span class="ing-note" data-i18n="ing_starch_note">Keeps the crumb tender, soft, and never rubbery</span>
+                        </div>
+                    </li>
+                    <li class="ingredient-item" onclick="toggleCheck(this, event)">
+                        <input type="checkbox" aria-label="Baking powder">
+                        <span class="ing-amount" data-i18n="ing_bp_amt">1.5 tsp (7 g)</span>
+                        <div class="ing-name">
+                            <span class="ing-title" data-i18n="ing_bp_name">Baking Powder</span>
+                            <span class="ing-note" data-i18n="ing_bp_note">Or 1 tsp baking powder + ¼ tsp baking soda if using kefir or yogurt</span>
+                        </div>
+                    </li>
+                    <li class="ingredient-item" onclick="toggleCheck(this, event)">
+                        <input type="checkbox" aria-label="Fine salt">
+                        <span class="ing-amount" data-i18n="ing_salt_amt">½ tsp (3 g)</span>
+                        <div class="ing-name">
+                            <span class="ing-title" data-i18n="ing_salt_name">Fine Salt</span>
+                            <span class="ing-note" data-i18n="ing_salt_note">Pinch for whipping egg whites; stir the rest into the batter</span>
+                        </div>
+                    </li>
+                    <li class="ingredient-item" onclick="toggleCheck(this, event)">
+                        <input type="checkbox" aria-label="Sweet Hungarian paprika">
+                        <span class="ing-amount" data-i18n="ing_paprika_amt">½ tsp</span>
+                        <div class="ing-name">
+                            <span class="ing-title" data-i18n="ing_paprika_name">Sweet Hungarian Paprika (Optional in Batter)</span>
+                            <span class="ing-note" data-i18n="ing_paprika_note">Warm colour and mild aroma without chilli heat</span>
+                        </div>
+                    </li>
+                    <li class="ingredient-item" onclick="toggleCheck(this, event)">
+                        <input type="checkbox" aria-label="3 large eggs">
+                        <span class="ing-amount" data-i18n="ing_eggs_amt">3 large</span>
+                        <div class="ing-name">
+                            <span class="ing-title" data-i18n="ing_eggs_name">Eggs, Separated Cold from the Fridge</span>
+                            <span class="ing-note" data-i18n="ing_eggs_note">Separate cleanly while chilled; wait to whip whites until Step 3</span>
+                        </div>
+                    </li>
+                    <li class="ingredient-item" onclick="toggleCheck(this, event)">
+                        <input type="checkbox" aria-label="Lactofree milk">
+                        <span class="ing-amount" data-i18n="ing_milk_amt">185 ml</span>
+                        <div class="ing-name">
+                            <span class="ing-title" data-i18n="ing_milk_name">Arla Lactofree Semi-Skimmed Milk</span>
+                            <span class="ing-note" data-i18n="ing_milk_note">Or 150 ml Lactofree milk + 2 tbsp kefir or Fage 0% yogurt</span>
+                        </div>
+                    </li>
+                    <li class="ingredient-item" onclick="toggleCheck(this, event)">
+                        <input type="checkbox" aria-label="Melted butter and pan brushing fat">
+                        <span class="ing-amount" data-i18n="ing_butter_amt">10 g + 5 g</span>
+                        <div class="ing-name">
+                            <span class="ing-title" data-i18n="ing_butter_name">Melted Butter (for Batter) + Butter or Mild Olive Oil (for Pan)</span>
+                            <span class="ing-note" data-i18n="ing_butter_note">10 g (~2 tsp) cooled slightly in batter + 5 g (1 tsp) brushed thinly on skillet</span>
+                        </div>
+                    </li>
+                </ul>
+
+                <!-- Layer 2: Clean-Label Sausage Filling -->
+                <div class="layer-title" data-i18n="layer2_title">Layer 2: Clean-Label Sausage Filling</div>
+                <ul class="ingredient-list">
+                    <li class="ingredient-item" onclick="toggleCheck(this, event)">
+                        <input type="checkbox" aria-label="Clean-label parówki">
+                        <span class="ing-amount" data-i18n="ing_parowki_amt">180 g (4 links)</span>
+                        <div class="ing-name">
+                            <span class="ing-title" data-i18n="ing_parowki_name">Clean-Label Poultry or Lean Pork Parówki</span>
+                            <span class="ing-note" data-i18n="ing_parowki_note">≥90–95% meat, zero carrageenan (E407), zero phosphates (E450–E452), ideally nitrite-free; skins peeled off, sliced 4–5 mm thick</span>
+                        </div>
+                    </li>
+                </ul>
+
+                <!-- Layer 3: UC-Safe Toppings -->
+                <div class="layer-title" data-i18n="layer3_title">Layer 3: UC-Safe Toppings</div>
+                <ul class="ingredient-list">
+                    <li class="ingredient-item" onclick="toggleCheck(this, event)">
+                        <input type="checkbox" aria-label="Blanched peeled deseeded tomato">
+                        <span class="ing-amount" data-i18n="ing_tomato_amt">1 large (~140 g)</span>
+                        <div class="ing-name">
+                            <span class="ing-title" data-i18n="ing_tomato_name">Ripe Tomato — Blanched 20–30 s, Peeled &amp; Deseeded</span>
+                            <span class="ing-note" data-i18n="ing_tomato_note">Thinly sliced and patted dry on double kitchen paper so it won't soak the crust</span>
+                        </div>
+                    </li>
+                    <li class="ingredient-item" onclick="toggleCheck(this, event)">
+                        <input type="checkbox" aria-label="Finely grated mature cheddar">
+                        <span class="ing-amount" data-i18n="ing_cheddar_amt">60 g</span>
+                        <div class="ing-name">
+                            <span class="ing-title" data-i18n="ing_cheddar_name">Finely Grated Mature Cheddar (&lt;0.1 g Lactose / 100 g)</span>
+                            <span class="ing-note" data-i18n="ing_cheddar_note">Fine grating doubles melty coverage; optional 50/50 split with patted-dry mozzarella</span>
+                        </div>
+                    </li>
+                    <li class="ingredient-item" onclick="toggleCheck(this, event)">
+                        <input type="checkbox" aria-label="Finely minced chives">
+                        <span class="ing-amount" data-i18n="ing_chives_amt">10 g (1–2 tbsp)</span>
+                        <div class="ing-name">
+                            <span class="ing-title" data-i18n="ing_chives_name">Finely Minced Chives</span>
+                            <span class="ing-note" data-i18n="ing_chives_note">Low-FODMAP green tops; tucked beneath cheese to soften gently under the lid</span>
+                        </div>
+                    </li>
+                    <li class="ingredient-item" onclick="toggleCheck(this, event)">
+                        <input type="checkbox" aria-label="Sweet paprika and marjoram topping">
+                        <span class="ing-amount" data-i18n="ing_topspice_amt">½ tsp</span>
+                        <div class="ing-name">
+                            <span class="ing-title" data-i18n="ing_topspice_name">Sweet Paprika + Optional Pinch Dried Marjoram</span>
+                            <span class="ing-note" data-i18n="ing_topspice_note">Dust over cheese before covering; keep freshly cracked black pepper strictly at the table for non-UC portions</span>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="btn-row">
+                    <button type="button" class="btn-action" onclick="clearChecks()" data-i18n="btn_reset">↺ Reset Checks</button>
+                    <button type="button" class="btn-action" onclick="window.print()" data-i18n="btn_print">🖨️ Print Recipe</button>
+                </div>
+            </section>
+
+            <!-- Pan Geometry & Hardware Setup Card -->
+            <section class="section-card">
+                <h2 data-i18n="sec_hardware_title">📐 Pan Geometry &amp; Hardware Setup</h2>
+                <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 1rem;" data-i18n-html="hardware_intro">
+                    Choose between <strong>2 medium pancakes</strong> (easier flip, lighter portions) or <strong>1 classic giant wheel</strong> depending on your pan size.
+                </p>
+
+                <div class="callout-box green" style="margin-top: 0; margin-bottom: 1rem;">
+                    <div data-i18n-html="hardware_option_a">
+                        <strong>Option A (Recommended): 2 Medium Pancakes (22–26 cm non-stick skillet + tight lid)</strong><br>
+                        Thinner batter sets through faster without over-browning the bottom, slides cleanly onto a dinner plate for effortless flipping, and lets you tailor toppings per pancake (keeping black pepper strictly off the UC portion).
+                    </div>
+                </div>
+
+                <div class="callout-box" style="margin-top: 0; margin-bottom: 1rem;">
+                    <div data-i18n-html="hardware_option_b">
+                        <strong>Option B (Original Style): 1 Giant Skillet Pancake (28–30 cm wide skillet + tight lid)</strong><br>
+                        Classic Polish sharing wheel cut into 4 wedges; needs an extra 1–2 minutes per side over low heat and a large flat plate (≥30 cm) for the plate-flip.
+                    </div>
+                </div>
+
+                <div class="callout-box" style="margin-top: 0;">
+                    <strong data-i18n="hardware_list_title">Required Kitchen Hardware:</strong>
+                    <div style="margin-top: 0.4rem; font-size: 0.88rem;" data-i18n-html="hardware_list_body">
+                        • <strong>Non-stick skillet + tight-fitting lid:</strong> Traps gentle steam so the puffed middle cooks through evenly.<br>
+                        • <strong>Flat dinner plate:</strong> Slightly wider than your pan for a clean, calm plate-flip.<br>
+                        • <strong>Two bowls + mixer/whisk:</strong> One large dry bowl for batter, plus one spotless, grease-free metal or glass bowl for whipping whites.<br>
+                        • <strong>Small essentials:</strong> Silicone spatula, pastry brush, kettle + mug for tomato blanching, and a wooden skewer or toothpick.
+                    </div>
+                </div>
+            </section>
+
+            <!-- Macro Ledger Card -->
+            <section class="section-card">
+                <h2 data-i18n="sec_nutrition_title">📊 Macro Ledger &amp; Nutrition Breakdown</h2>
+                <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.9rem;" data-i18n-html="nutrition_intro">
+                    Per serving (<strong>1 of 2 generous main-meal halves</strong>, ~380 g cooked). Cutting into <strong>4 lighter wedges</strong> gives ~442 kcal and 23.1 g protein per wedge.
+                </p>
+                <table class="nutrition-table">
+                    <thead>
+                        <tr>
+                            <th data-i18n="nutr_th_metric">Nutrient</th>
+                            <th data-i18n="nutr_th_val">Per Serving (1/2)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-i18n="macro_lbl_cals">Calories (Full Batch: 1,768 kcal)</td>
+                            <td data-i18n="macro_val_cals">884 kcal</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="macro_lbl_protein">Protein</td>
+                            <td data-i18n="macro_val_protein">46.3 g (21.0% cal)</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="macro_lbl_fats">Fats</td>
+                            <td data-i18n="macro_val_fats">39.1 g (39.8% cal)</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="macro_lbl_carbs">Carbohydrates</td>
+                            <td data-i18n="macro_val_carbs">83.8 g (37.9% cal)</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="macro_lbl_fiber">Dietary Fiber (Low-Residue)</td>
+                            <td data-i18n="macro_val_fiber">3.3 g</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div style="margin-top: 1rem; font-size: 0.84rem; color: var(--text-muted);" data-i18n="nutrition_note">
+                    💡 Calculated using 180 g clean-label poultry parówki (4 links), 185 ml Arla Lactofree semi-skimmed milk, 60 g mature cheddar, and 15 g total butter. Standard pork parówki typically add ~15–20 g extra fat across the batch (~7.5–10 g per serving).
+                </div>
+            </section>
+        </div>
+
+        <!-- Right Column: Mise en Place, Step-by-Step, UC Swaps & Notes, Reheating -->
+        <div class="right-col">
+            <!-- Optimal Mise en Place Card (FIRST in right column) -->
+            <section class="section-card">
+                <h2 data-i18n="sec_mise_title">🧭 Optimal Mise en Place (4 Stations &amp; 10-Min Flow)</h2>
+                <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1rem;" data-i18n="mise_intro">
+                    Whipped egg whites slowly deflate if left sitting, and Side 2 toppings must land within ~20 seconds of flipping while the bottom cooks. Staging these four stations lets the batter rest for 10 minutes with zero wasted time.
+                </p>
+
+                <div class="layer-title" data-i18n="mise_stations_title">4 Physical Prep Stations (Check Off as Staged)</div>
+                <ul class="ingredient-list">
+                    <li class="ingredient-item" onclick="toggleCheck(this, event)">
+                        <input type="checkbox" aria-label="Station 1 Dry Bowl">
+                        <span class="ing-amount" data-i18n="st1_lbl">Station 1</span>
+                        <div class="ing-name">
+                            <span class="ing-title" data-i18n="st1_title">Dry Bowl</span>
+                            <span class="ing-note" data-i18n="st1_note">Whisk 170 g flour, 30 g potato starch, 1.5 tsp baking powder, salt (minus a pinch), and optional ½ tsp sweet paprika in a large mixing bowl.</span>
+                        </div>
+                    </li>
+                    <li class="ingredient-item" onclick="toggleCheck(this, event)">
+                        <input type="checkbox" aria-label="Station 2 Cold-Egg Split">
+                        <span class="ing-amount" data-i18n="st2_lbl">Station 2</span>
+                        <div class="ing-name">
+                            <span class="ing-title" data-i18n="st2_title">Cold-Egg Split</span>
+                            <span class="ing-note" data-i18n="st2_note">Separate 3 cold eggs: drop yolks straight into a jug with 185 ml Lactofree milk + 10 g cooled melted butter; drop whites into a spotless, grease-free metal/glass bowl with a pinch of salt (do NOT whip yet).</span>
+                        </div>
+                    </li>
+                    <li class="ingredient-item" onclick="toggleCheck(this, event)">
+                        <input type="checkbox" aria-label="Station 3 Stove-Side Toppings Plate">
+                        <span class="ing-amount" data-i18n="st3_lbl">Station 3</span>
+                        <div class="ing-name">
+                            <span class="ing-title" data-i18n="st3_title">Stove-Side Toppings Plate</span>
+                            <span class="ing-note" data-i18n="st3_note">Blanched, peeled, deseeded, thinly sliced tomato laid flat on double kitchen paper; 60 g finely grated cheddar; 10 g finely minced chives; ½ tsp sweet paprika spoon (keep black pepper separate on the dining table).</span>
+                        </div>
+                    </li>
+                    <li class="ingredient-item" onclick="toggleCheck(this, event)">
+                        <input type="checkbox" aria-label="Station 4 Sausage and Flip Zone">
+                        <span class="ing-amount" data-i18n="st4_lbl">Station 4</span>
+                        <div class="ing-name">
+                            <span class="ing-title" data-i18n="st4_title">Sausage &amp; Flip Zone</span>
+                            <span class="ing-note" data-i18n="st4_note">Peeled, 4–5 mm sliced parówki + paper-towel blotting plate; non-stick skillet + tight lid + wide flat dinner plate + silicone spatula + brushed fat + skewer.</span>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="layer-title" style="margin-top: 1.5rem;" data-i18n="mise_timeline_title">Zero-Idle 10-Min Prep Sequence</div>
+                <div class="table-wrap">
+                    <table class="matrix-table">
+                        <thead>
+                            <tr>
+                                <th data-i18n="mise_th_time">Time</th>
+                                <th data-i18n="mise_th_action">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="font-weight: 700; white-space: nowrap;" data-i18n="mise_r1_time">Min 0–2</td>
+                                <td data-i18n="mise_r1_act">Boil kettle → peel &amp; slice parówki (4–5 mm), finely grate cheddar, finely mince chives.</td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: 700; white-space: nowrap;" data-i18n="mise_r2_time">Min 2–4</td>
+                                <td data-i18n="mise_r2_act">Score X on tomato, blanch 20–30 s, cold shock, peel, deseed, slice thin &amp; blot dry on double kitchen paper.</td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: 700; white-space: nowrap;" data-i18n="mise_r3_time">Min 4–5</td>
+                                <td data-i18n="mise_r3_act">Whisk yolk-milk-butter mix into Dry Bowl until smooth ribbon → start 10-min batter rest (softens flour and absorbs liquid smoothly).</td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: 700; white-space: nowrap;" data-i18n="mise_r4_time">Min 5–7</td>
+                                <td data-i18n="mise_r4_act">Dry-sear parówki slices in skillet (1.5–2 min), blot on kitchen paper, wipe skillet clean.</td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: 700; white-space: nowrap;" data-i18n="mise_r5_time">Min 7–10</td>
+                                <td data-i18n="mise_r5_act">Whip egg whites to glossy medium-stiff peaks (soft curved tip, not dry or clumpy).</td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: 700; white-space: nowrap;" data-i18n="mise_r6_time">Min 10</td>
+                                <td data-i18n="mise_r6_act">Fold whites into rested batter in two gentle additions → straight into pre-warmed low-medium skillet.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Step-by-Step Cooking Execution -->
+            <section class="section-card">
+                <h2 data-i18n="sec_method_title">🔥 Step-by-Step Cooking Execution</h2>
+                <ol class="step-list">
+                    <!-- Step 1 -->
+                    <li class="step-item">
+                        <div class="step-title" data-i18n="step1_title">Hydrate &amp; Rest Yolk Base (10 min)</div>
+                        <div class="step-body">
+                            <p data-i18n-html="step1_p1">Pour the whisked egg yolks, 185 ml Lactofree milk, and 10 g cooled melted butter into the Dry Bowl. Whisk gently just until smooth with no dry pockets—avoid over-beating. Cover lightly and let rest for <strong>10 minutes</strong> while you sear the sausages.</p>
+                            <div class="callout-box" data-i18n-html="step1_cue">🛑 <strong>Consistency Check:</strong> The rested base should fall off the whisk in a smooth, thick ribbon without lumps or dry flour streaks.</div>
+                        </div>
+                    </li>
+
+                    <!-- Step 2 -->
+                    <li class="step-item">
+                        <div class="step-title" data-i18n="step2_title">Dry-Sear &amp; Blot Parówki (1.5–2 min)</div>
+                        <div class="step-body">
+                            <p data-i18n-html="step2_p1">Heat your dry non-stick skillet over medium heat. Scatter the peeled 4–5 mm <em>parówki</em> slices in a single layer and sear for <strong>1.5–2 minutes</strong>, tossing once until lightly browned on the cut edges. Transfer to a paper-towel plate to blot away loose grease, then wipe the skillet clean.</p>
+                            <div class="callout-box" data-i18n-html="step2_cue">💡 <strong>Visual Cue:</strong> Look for light golden-pink rims and dry-looking surfaces on the slices—this keeps them from pooling grease or weeping moisture into the pancake crumb.</div>
+                        </div>
+                    </li>
+
+                    <!-- Step 3 -->
+                    <li class="step-item">
+                        <div class="step-title" data-i18n="step3_title">Whip Whites &amp; Gentle Two-Stage Fold</div>
+                        <div class="step-body">
+                            <p data-i18n-html="step3_p1">Beat the 3 cold egg whites with a pinch of salt in the grease-free bowl until glossy <strong>medium-stiff peaks</strong> form (when lifted, peaks hold upright with softly curling tips—stop before they look dry or clumpy).</p>
+                            <p data-i18n-html="step3_p2">Fold <strong>one-third</strong> of the whites into the rested batter to lighten it, then gently fold in the remaining <strong>two-thirds</strong> with a silicone spatula from the bottom up until just combined.</p>
+                            <p data-i18n-html="step3_fallback"><em>Quick Weeknight Option:</em> Short on time? Skip separating and whipping—beat 3 whole eggs with 150 ml milk + 50 ml sparkling mineral water for a flatter, quicker skillet pancake.</p>
+                            <div class="callout-box" data-i18n-html="step3_cue">🛑 <strong>Consistency Check:</strong> The finished batter should look airy and mousse-like, holding soft folds on the spatula rather than deflating into a thin liquid.</div>
+                        </div>
+                    </li>
+
+                    <!-- Step 4 -->
+                    <li class="step-item">
+                        <div class="step-title" data-i18n="step4_title">Cook Side 1 — Lid ON, Low-Medium Heat (4–6 min)</div>
+                        <div class="step-body">
+                            <p data-i18n-html="step4_p1">Set the wiped skillet over <strong>low-medium heat</strong> and brush thinly with butter or mild olive oil (2.5 g / ½ tsp per medium pancake, or 5 g for 1 giant pancake). Pour in the batter right away, scatter the blotted <em>parówki</em> coins evenly across the wet top, and <strong>cover tightly with the lid</strong>.</p>
+                            <p data-i18n-html="step4_p2">Run an <strong>early check at minute 4</strong> (minute 5 for giant): cook <strong>4–6 minutes</strong> total for 22–26 cm medium pancakes, or <strong>6–8 minutes</strong> for a 28–30 cm giant pancake.</p>
+                            <div class="callout-box" data-i18n-html="step4_cue">💡 <strong>Visual Cue:</strong> Ready to flip when the outer ring turns matte and set, puffed surface bubbles no longer slosh when nudged, and peeking under one edge shows an even golden-amber crust.</div>
+                        </div>
+                    </li>
+
+                    <!-- Step 5 -->
+                    <li class="step-item">
+                        <div class="step-title" data-i18n="step5_title">Clean Plate-Flip &amp; Layer Toppings (~20 sec)</div>
+                        <div class="step-body">
+                            <p data-i18n-html="step5_p1">Slide the pancake smoothly onto your wide flat dinner plate, <em>parówki</em>-side up. Place the empty skillet upside down over the plate, grip both together firmly with kitchen towels, and flip in one clean motion so the browned underside faces up in the pan.</p>
+                            <p data-i18n-html="step5_p2">Turn the burner down to <strong>low</strong> and top swiftly from Station 3: lay on the patted-dry peeled tomato slices, scatter the finely minced chives right over the hot surface so they soften under the cheese, blanket with finely grated cheddar, and dust with sweet paprika (and optional marjoram).</p>
+                            <div class="callout-box" data-i18n-html="step5_cue">✨ <strong>Taste Check:</strong> Sweet paprika gives rich colour and mellow warmth with zero throat burn; keep freshly cracked black pepper strictly at the table for non-UC portions.</div>
+                        </div>
+                    </li>
+
+                    <!-- Step 6 -->
+                    <li class="step-item">
+                        <div class="step-title" data-i18n="step6_title">Cook Side 2 — Lid ON, Low Heat &amp; 2-Min Rest (3–5 min)</div>
+                        <div class="step-body">
+                            <p data-i18n-html="step6_p1">Cover again with the <strong>tight lid</strong> on <strong>low heat</strong>. Do an <strong>early check at minute 3</strong> (minute 4 for giant): cook <strong>3–5 minutes</strong> for medium pancakes, or <strong>5–6 minutes</strong> for a giant pancake, until the cheddar is melted and the base is lightly golden.</p>
+                            <p data-i18n-html="step6_p2">Slide onto a serving board and let rest <strong>2 minutes off-heat</strong> before cutting into halves or wedges so the tender crumb settles cleanly.</p>
+                            <div class="callout-box" data-i18n-html="step6_cue">🛑 <strong>Consistency Check:</strong> Cheddar is smoothly melted, the center springs back gently to a light finger tap, and a wooden skewer pushed into the middle comes out clean with zero wet batter.</div>
+                        </div>
+                    </li>
+                </ol>
+            </section>
+
+            <!-- UC-Safe Swap Reference Table & Culinary Notes -->
+            <section class="section-card">
+                <h2 data-i18n="sec_uc_title">🌿 UC-Safe Swap Guide &amp; Culinary Notes</h2>
+                <div class="table-wrap" style="margin-bottom: 1.25rem;">
+                    <table class="matrix-table">
+                        <thead>
+                            <tr>
+                                <th data-i18n="swap_th_item">Element</th>
+                                <th data-i18n="swap_th_orig">Original Classic</th>
+                                <th data-i18n="swap_th_uc">UC-Safe Upgrade</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="font-weight: 600;" data-i18n="swap_r1_item">Sausage</td>
+                                <td data-i18n="swap_r1_orig">Standard pork parówki (skin on, gums/phosphates)</td>
+                                <td data-i18n="swap_r1_uc">≥90–95% meat clean-label poultry/lean pork, skin peeled, zero E407/phosphates, dry-seared &amp; blotted</td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: 600;" data-i18n="swap_r2_item">Milk</td>
+                                <td data-i18n="swap_r2_orig">Regular cow's milk</td>
+                                <td data-i18n="swap_r2_uc">Arla Lactofree semi-skimmed (or + 2 tbsp kefir / Fage 0%)</td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: 600;" data-i18n="swap_r3_item">Flour Base</td>
+                                <td data-i18n="swap_r3_orig">Plain wheat flour only</td>
+                                <td data-i18n="swap_r3_uc">Refined low-residue white flour + 30 g potato starch for a soft, airy crumb</td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: 600;" data-i18n="swap_r4_item">Tomato</td>
+                                <td data-i18n="swap_r4_orig">Raw tomato slices with skin &amp; seeds</td>
+                                <td data-i18n="swap_r4_uc">Blanched 20–30 s, peeled, deseeded, thinly sliced &amp; patted dry</td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: 600;" data-i18n="swap_r5_item">Cheese</td>
+                                <td data-i18n="swap_r5_orig">Coarse-grated high-lactose cheese</td>
+                                <td data-i18n="swap_r5_uc">Finely grated mature cheddar (&lt;0.1 g lactose/100 g) for double coverage</td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: 600;" data-i18n="swap_r6_item">Aromatics &amp; Spice</td>
+                                <td data-i18n="swap_r6_orig">Raw chunky chives/onion + cooked black pepper</td>
+                                <td data-i18n="swap_r6_uc">Finely minced chives steamed under cheese + sweet paprika; black pepper at the table only</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Note (a) -->
+                <div class="science-card">
+                    <div class="science-title" data-i18n="note_a_title">☁️ Why Whipped Whites, Baking Powder &amp; Potato Starch Stay Light</div>
+                    <div class="science-body" data-i18n="note_a_body">
+                        Beating cold egg whites traps thousands of tiny air pockets, and baking powder gives a second lift once the batter hits the warm skillet. Trading 30 g of plain flour for potato starch softens the wheat chew so the thick pancake stays cloud-light and slices cleanly instead of turning heavy or rubbery as it cools.
+                    </div>
+                </div>
+
+                <!-- Note (b) -->
+                <div class="science-card">
+                    <div class="science-title" data-i18n="note_b_title">🍳 Why Pre-Searing Parówki &amp; Covering Side 1 Prevents Soggy Centers</div>
+                    <div class="science-body" data-i18n="note_b_body">
+                        Giving the peeled parówki slices a quick 1.5–2 minute dry sear and a blot on kitchen paper cooks out excess surface water and loose fat before they ever enter the batter—preventing soggy rings inside the pancake. Clamping on a tight lid for Side 1 traps gentle heat above the batter so the thick middle sets through evenly before the underside can over-brown.
+                    </div>
+                </div>
+
+                <!-- Note (c) -->
+                <div class="science-card">
+                    <div class="science-title" data-i18n="note_c_title">🌿 Gentle on the Gut, True to Polish Comfort</div>
+                    <div class="science-body" data-i18n="note_c_body">
+                        Blanching, peeling, and deseeding the tomato strips out tough skins and seeds while keeping sweet tomato richness, Lactofree milk and aged cheddar cut lactose down to trace amounts, and clean-label parówki leave out carrageenan and harsh fillers. Mincing chives fine and letting them steam soft beneath melted cheese preserves classic Polish flavor without raw bite.
+                    </div>
+                </div>
+            </section>
+
+            <!-- Reheating & Storage Guide -->
+            <section class="section-card">
+                <h2 data-i18n="sec_reheat_title">♨️ Reheating &amp; Storage Guide</h2>
+                <div class="table-wrap">
+                    <table class="matrix-table">
+                        <thead>
+                            <tr>
+                                <th data-i18n="reheat_th_method">Method</th>
+                                <th data-i18n="reheat_th_time">Time &amp; Heat</th>
+                                <th data-i18n="reheat_th_notes">Results &amp; Tips</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="font-weight: 600;" data-i18n="reheat_r1_method">Dry Covered Skillet (Best)</td>
+                                <td data-i18n="reheat_r1_time">Low heat + 1 tsp water, lid ON, 3–4 min</td>
+                                <td data-i18n="reheat_r1_notes">Drop 1 tsp water beside the slice before covering—gentle steam warms the center and re-melts cheddar without drying out the base.</td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: 600;" data-i18n="reheat_r2_method">Oven or Air Fryer</td>
+                                <td data-i18n="reheat_r2_time">160°C for 4–5 min</td>
+                                <td data-i18n="reheat_r2_notes">Warms multiple wedges evenly with lightly crisp edges; tent loosely with foil for the first 2 minutes if the cheese is already dark.</td>
+                            </tr>
+                            <tr>
+                                <td style="font-weight: 600;" data-i18n="reheat_r3_method">Fridge Storage</td>
+                                <td data-i18n="reheat_r3_time">1–2 days airtight (2–4°C)</td>
+                                <td data-i18n="reheat_r3_notes">Best enjoyed fresh from the pan for peak whipped-egg fluffiness; not recommended for freezing (lofty crumb goes flat and tomato weeps).</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <span data-i18n="footer_text">Open-Source Home Cookbook • High-Protein Polish Comfort &amp; Gentle Digestion</span> • 
+        <a href="index.html" data-i18n="footer_back">Back to Cookbook Home →</a>
+    </footer>
+</div>
+
+<script>
+    const translations = {
+        "en": {
+            "meta_title": "Fluffy Polish Skillet Pancake (UC-Friendly Sausage Pancake)",
+            "meta_desc": "Fluffy Polish skillet pancake with dry-seared clean-label parówki, peeled deseeded tomato, minced chives, and melted mature cheddar. Whipped egg-white loft, 46.3g protein per serving, and UC-friendly mise en place.",
+            "nav_back": "← Back to Recipes",
+            "nav_link_cottage": "Cottage Pie",
+            "nav_link_burritos": "Freezer Burritos",
+            "nav_link_curry": "Japanese Curry",
+            "nav_link_tuna": "Tuna Pasta",
+            "nav_link_placek": "Sausage Pancake",
+            "nav_link_napoli": "🍫 Mango Tango",
+            "nav_link_about": "About",
+            "badge_protein": "⚡ 46.3g Protein / Serving",
+            "badge_gut": "🌿 UC & Sensitive Gut Friendly (WZJG)",
+            "badge_time": "⏱️ ~25m Total",
+            "hero_title": "Fluffy Polish Skillet Pancake",
+            "hero_subtitle": "Whipped Egg-White Loft, Savoury Seared Parówki & Optimal Mise en Place",
+            "hero_desc": "A golden, pillowy Polish skillet pancake upgraded for sensitive guts without losing a bite of nostalgic comfort. Folding whipped egg whites and potato starch into a rested yolk batter gives a light, tender crumb, studded with dry-seared clean-label poultry <em>parówki</em> and finished under a lid with peeled, deseeded tomato, finely minced chives, and melted mature cheddar. Scaled for <strong>2 generous main-meal halves</strong> (or <strong>4 lighter wedges</strong>).",
+            "stat_portions_val": "2",
+            "stat_portions_lbl": "Generous Servings",
+            "stat_cals_val": "~884",
+            "stat_cals_lbl": "Calories / Serving",
+            "stat_protein_val": "46.3 g",
+            "stat_protein_lbl": "Protein / Serving",
+            "stat_fats_val": "39.1 g",
+            "stat_fats_lbl": "Fats / Serving",
+            "stat_time_val": "~25 min",
+            "stat_time_lbl": "Prep + Cook",
+            "sec_ingredients_title": "🛒 Ingredients Checklist",
+            "sec_ingredients_sub": "Scaled for 2 generous main-meal servings (or 4 lighter wedges) — 2 medium 22–26 cm pancakes or 1 giant 28–30 cm pancake. Click any item to check it off.",
+            "layer1_title": "Layer 1: Fluffy Yolk & Starch Batter",
+            "ing_flour_amt": "170 g",
+            "ing_flour_name": "Plain White Flour (Type 450/500 or White Refined Spelt)",
+            "ing_flour_note": "Low-residue, zero bran — gentle on sensitive digestion",
+            "ing_starch_amt": "30 g",
+            "ing_starch_name": "Potato Starch (or Cornstarch)",
+            "ing_starch_note": "Keeps the crumb tender, soft, and never rubbery",
+            "ing_bp_amt": "1.5 tsp (7 g)",
+            "ing_bp_name": "Baking Powder",
+            "ing_bp_note": "Or 1 tsp baking powder + ¼ tsp baking soda if using kefir or yogurt",
+            "ing_salt_amt": "½ tsp (3 g)",
+            "ing_salt_name": "Fine Salt",
+            "ing_salt_note": "Pinch for whipping egg whites; stir the rest into the batter",
+            "ing_paprika_amt": "½ tsp",
+            "ing_paprika_name": "Sweet Hungarian Paprika (Optional in Batter)",
+            "ing_paprika_note": "Warm colour and mild aroma without chilli heat",
+            "ing_eggs_amt": "3 large",
+            "ing_eggs_name": "Eggs, Separated Cold from the Fridge",
+            "ing_eggs_note": "Separate cleanly while chilled; wait to whip whites until Step 3",
+            "ing_milk_amt": "185 ml",
+            "ing_milk_name": "Arla Lactofree Semi-Skimmed Milk",
+            "ing_milk_note": "Or 150 ml Lactofree milk + 2 tbsp kefir or Fage 0% yogurt",
+            "ing_butter_amt": "10 g + 5 g",
+            "ing_butter_name": "Melted Butter (for Batter) + Butter or Mild Olive Oil (for Pan)",
+            "ing_butter_note": "10 g (~2 tsp) cooled slightly in batter + 5 g (1 tsp) brushed thinly on skillet",
+            "layer2_title": "Layer 2: Clean-Label Sausage Filling",
+            "ing_parowki_amt": "180 g (4 links)",
+            "ing_parowki_name": "Clean-Label Poultry or Lean Pork Parówki",
+            "ing_parowki_note": "≥90–95% meat, zero carrageenan (E407), zero phosphates (E450–E452), ideally nitrite-free; skins peeled off, sliced 4–5 mm thick",
+            "layer3_title": "Layer 3: UC-Safe Toppings",
+            "ing_tomato_amt": "1 large (~140 g)",
+            "ing_tomato_name": "Ripe Tomato — Blanched 20–30 s, Peeled & Deseeded",
+            "ing_tomato_note": "Thinly sliced and patted dry on double kitchen paper so it won't soak the crust",
+            "ing_cheddar_amt": "60 g",
+            "ing_cheddar_name": "Finely Grated Mature Cheddar (<0.1 g Lactose / 100 g)",
+            "ing_cheddar_note": "Fine grating doubles melty coverage; optional 50/50 split with patted-dry mozzarella",
+            "ing_chives_amt": "10 g (1–2 tbsp)",
+            "ing_chives_name": "Finely Minced Chives",
+            "ing_chives_note": "Low-FODMAP green tops; tucked beneath cheese to soften gently under the lid",
+            "ing_topspice_amt": "½ tsp",
+            "ing_topspice_name": "Sweet Paprika + Optional Pinch Dried Marjoram",
+            "ing_topspice_note": "Dust over cheese before covering; keep freshly cracked black pepper strictly at the table for non-UC portions",
+            "btn_reset": "↺ Reset Checks",
+            "btn_print": "🖨️ Print Recipe",
+            "sec_hardware_title": "📐 Pan Geometry & Hardware Setup",
+            "hardware_intro": "Choose between <strong>2 medium pancakes</strong> (easier flip, lighter portions) or <strong>1 classic giant wheel</strong> depending on your pan size.",
+            "hardware_option_a": "<strong>Option A (Recommended): 2 Medium Pancakes (22–26 cm non-stick skillet + tight lid)</strong><br>Thinner batter sets through faster without over-browning the bottom, slides cleanly onto a dinner plate for effortless flipping, and lets you tailor toppings per pancake (keeping black pepper strictly off the UC portion).",
+            "hardware_option_b": "<strong>Option B (Original Style): 1 Giant Skillet Pancake (28–30 cm wide skillet + tight lid)</strong><br>Classic Polish sharing wheel cut into 4 wedges; needs an extra 1–2 minutes per side over low heat and a large flat plate (≥30 cm) for the plate-flip.",
+            "hardware_list_title": "Required Kitchen Hardware:",
+            "hardware_list_body": "• <strong>Non-stick skillet + tight-fitting lid:</strong> Traps gentle steam so the puffed middle cooks through evenly.<br>• <strong>Flat dinner plate:</strong> Slightly wider than your pan for a clean, calm plate-flip.<br>• <strong>Two bowls + mixer/whisk:</strong> One large dry bowl for batter, plus one spotless, grease-free metal or glass bowl for whipping whites.<br>• <strong>Small essentials:</strong> Silicone spatula, pastry brush, kettle + mug for tomato blanching, and a wooden skewer or toothpick.",
+            "sec_nutrition_title": "📊 Macro Ledger & Nutrition Breakdown",
+            "nutrition_intro": "Per serving (<strong>1 of 2 generous main-meal halves</strong>, ~380 g cooked). Cutting into <strong>4 lighter wedges</strong> gives ~442 kcal and 23.1 g protein per wedge.",
+            "nutr_th_metric": "Nutrient",
+            "nutr_th_val": "Per Serving (1/2)",
+            "macro_lbl_cals": "Calories (Full Batch: 1,768 kcal)",
+            "macro_val_cals": "884 kcal",
+            "macro_lbl_protein": "Protein",
+            "macro_val_protein": "46.3 g (21.0% cal)",
+            "macro_lbl_fats": "Fats",
+            "macro_val_fats": "39.1 g (39.8% cal)",
+            "macro_lbl_carbs": "Carbohydrates",
+            "macro_val_carbs": "83.8 g (37.9% cal)",
+            "macro_lbl_fiber": "Dietary Fiber (Low-Residue)",
+            "macro_val_fiber": "3.3 g",
+            "nutrition_note": "💡 Calculated using 180 g clean-label poultry parówki (4 links), 185 ml Arla Lactofree semi-skimmed milk, 60 g mature cheddar, and 15 g total butter. Standard pork parówki typically add ~15–20 g extra fat across the batch (~7.5–10 g per serving).",
+            "sec_mise_title": "🧭 Optimal Mise en Place (4 Stations & 10-Min Flow)",
+            "mise_intro": "Whipped egg whites slowly deflate if left sitting, and Side 2 toppings must land within ~20 seconds of flipping while the bottom cooks. Staging these four stations lets the batter rest for 10 minutes with zero wasted time.",
+            "mise_stations_title": "4 Physical Prep Stations (Check Off as Staged)",
+            "st1_lbl": "Station 1",
+            "st1_title": "Dry Bowl",
+            "st1_note": "Whisk 170 g flour, 30 g potato starch, 1.5 tsp baking powder, salt (minus a pinch), and optional ½ tsp sweet paprika in a large mixing bowl.",
+            "st2_lbl": "Station 2",
+            "st2_title": "Cold-Egg Split",
+            "st2_note": "Separate 3 cold eggs: drop yolks straight into a jug with 185 ml Lactofree milk + 10 g cooled melted butter; drop whites into a spotless, grease-free metal/glass bowl with a pinch of salt (do NOT whip yet).",
+            "st3_lbl": "Station 3",
+            "st3_title": "Stove-Side Toppings Plate",
+            "st3_note": "Blanched, peeled, deseeded, thinly sliced tomato laid flat on double kitchen paper; 60 g finely grated cheddar; 10 g finely minced chives; ½ tsp sweet paprika spoon (keep black pepper separate on the dining table).",
+            "st4_lbl": "Station 4",
+            "st4_title": "Sausage & Flip Zone",
+            "st4_note": "Peeled, 4–5 mm sliced parówki + paper-towel blotting plate; non-stick skillet + tight lid + wide flat dinner plate + silicone spatula + brushed fat + skewer.",
+            "mise_timeline_title": "Zero-Idle 10-Min Prep Sequence",
+            "mise_th_time": "Time",
+            "mise_th_action": "Action",
+            "mise_r1_time": "Min 0–2",
+            "mise_r1_act": "Boil kettle → peel & slice parówki (4–5 mm), finely grate cheddar, finely mince chives.",
+            "mise_r2_time": "Min 2–4",
+            "mise_r2_act": "Score X on tomato, blanch 20–30 s, cold shock, peel, deseed, slice thin & blot dry on double kitchen paper.",
+            "mise_r3_time": "Min 4–5",
+            "mise_r3_act": "Whisk yolk-milk-butter mix into Dry Bowl until smooth ribbon → start 10-min batter rest (softens flour and absorbs liquid smoothly).",
+            "mise_r4_time": "Min 5–7",
+            "mise_r4_act": "Dry-sear parówki slices in skillet (1.5–2 min), blot on kitchen paper, wipe skillet clean.",
+            "mise_r5_time": "Min 7–10",
+            "mise_r5_act": "Whip egg whites to glossy medium-stiff peaks (soft curved tip, not dry or clumpy).",
+            "mise_r6_time": "Min 10",
+            "mise_r6_act": "Fold whites into rested batter in two gentle additions → straight into pre-warmed low-medium skillet.",
+            "sec_method_title": "🔥 Step-by-Step Cooking Execution",
+            "step1_title": "Hydrate & Rest Yolk Base (10 min)",
+            "step1_p1": "Pour the whisked egg yolks, 185 ml Lactofree milk, and 10 g cooled melted butter into the Dry Bowl. Whisk gently just until smooth with no dry pockets—avoid over-beating. Cover lightly and let rest for <strong>10 minutes</strong> while you sear the sausages.",
+            "step1_cue": "🛑 <strong>Consistency Check:</strong> The rested base should fall off the whisk in a smooth, thick ribbon without lumps or dry flour streaks.",
+            "step2_title": "Dry-Sear & Blot Parówki (1.5–2 min)",
+            "step2_p1": "Heat your dry non-stick skillet over medium heat. Scatter the peeled 4–5 mm <em>parówki</em> slices in a single layer and sear for <strong>1.5–2 minutes</strong>, tossing once until lightly browned on the cut edges. Transfer to a paper-towel plate to blot away loose grease, then wipe the skillet clean.",
+            "step2_cue": "💡 <strong>Visual Cue:</strong> Look for light golden-pink rims and dry-looking surfaces on the slices—this keeps them from pooling grease or weeping moisture into the pancake crumb.",
+            "step3_title": "Whip Whites & Gentle Two-Stage Fold",
+            "step3_p1": "Beat the 3 cold egg whites with a pinch of salt in the grease-free bowl until glossy <strong>medium-stiff peaks</strong> form (when lifted, peaks hold upright with softly curling tips—stop before they look dry or clumpy).",
+            "step3_p2": "Fold <strong>one-third</strong> of the whites into the rested batter to lighten it, then gently fold in the remaining <strong>two-thirds</strong> with a silicone spatula from the bottom up until just combined.",
+            "step3_fallback": "<em>Quick Weeknight Option:</em> Short on time? Skip separating and whipping—beat 3 whole eggs with 150 ml milk + 50 ml sparkling mineral water for a flatter, quicker skillet pancake.",
+            "step3_cue": "🛑 <strong>Consistency Check:</strong> The finished batter should look airy and mousse-like, holding soft folds on the spatula rather than deflating into a thin liquid.",
+            "step4_title": "Cook Side 1 — Lid ON, Low-Medium Heat (4–6 min)",
+            "step4_p1": "Set the wiped skillet over <strong>low-medium heat</strong> and brush thinly with butter or mild olive oil (2.5 g / ½ tsp per medium pancake, or 5 g for 1 giant pancake). Pour in the batter right away, scatter the blotted <em>parówki</em> coins evenly across the wet top, and <strong>cover tightly with the lid</strong>.",
+            "step4_p2": "Run an <strong>early check at minute 4</strong> (minute 5 for giant): cook <strong>4–6 minutes</strong> total for 22–26 cm medium pancakes, or <strong>6–8 minutes</strong> for a 28–30 cm giant pancake.",
+            "step4_cue": "💡 <strong>Visual Cue:</strong> Ready to flip when the outer ring turns matte and set, puffed surface bubbles no longer slosh when nudged, and peeking under one edge shows an even golden-amber crust.",
+            "step5_title": "Clean Plate-Flip & Layer Toppings (~20 sec)",
+            "step5_p1": "Slide the pancake smoothly onto your wide flat dinner plate, <em>parówki</em>-side up. Place the empty skillet upside down over the plate, grip both together firmly with kitchen towels, and flip in one clean motion so the browned underside faces up in the pan.",
+            "step5_p2": "Turn the burner down to <strong>low</strong> and top swiftly from Station 3: lay on the patted-dry peeled tomato slices, scatter the finely minced chives right over the hot surface so they soften under the cheese, blanket with finely grated cheddar, and dust with sweet paprika (and optional marjoram).",
+            "step5_cue": "✨ <strong>Taste Check:</strong> Sweet paprika gives rich colour and mellow warmth with zero throat burn; keep freshly cracked black pepper strictly at the table for non-UC portions.",
+            "step6_title": "Cook Side 2 — Lid ON, Low Heat & 2-Min Rest (3–5 min)",
+            "step6_p1": "Cover again with the <strong>tight lid</strong> on <strong>low heat</strong>. Do an <strong>early check at minute 3</strong> (minute 4 for giant): cook <strong>3–5 minutes</strong> for medium pancakes, or <strong>5–6 minutes</strong> for a giant pancake, until the cheddar is melted and the base is lightly golden.",
+            "step6_p2": "Slide onto a serving board and let rest <strong>2 minutes off-heat</strong> before cutting into halves or wedges so the tender crumb settles cleanly.",
+            "step6_cue": "🛑 <strong>Consistency Check:</strong> Cheddar is smoothly melted, the center springs back gently to a light finger tap, and a wooden skewer pushed into the middle comes out clean with zero wet batter.",
+            "sec_uc_title": "🌿 UC-Safe Swap Guide & Culinary Notes",
+            "swap_th_item": "Element",
+            "swap_th_orig": "Original Classic",
+            "swap_th_uc": "UC-Safe Upgrade",
+            "swap_r1_item": "Sausage",
+            "swap_r1_orig": "Standard pork parówki (skin on, gums/phosphates)",
+            "swap_r1_uc": "≥90–95% meat clean-label poultry/lean pork, skin peeled, zero E407/phosphates, dry-seared & blotted",
+            "swap_r2_item": "Milk",
+            "swap_r2_orig": "Regular cow's milk",
+            "swap_r2_uc": "Arla Lactofree semi-skimmed (or + 2 tbsp kefir / Fage 0%)",
+            "swap_r3_item": "Flour Base",
+            "swap_r3_orig": "Plain wheat flour only",
+            "swap_r3_uc": "Refined low-residue white flour + 30 g potato starch for a soft, airy crumb",
+            "swap_r4_item": "Tomato",
+            "swap_r4_orig": "Raw tomato slices with skin & seeds",
+            "swap_r4_uc": "Blanched 20–30 s, peeled, deseeded, thinly sliced & patted dry",
+            "swap_r5_item": "Cheese",
+            "swap_r5_orig": "Coarse-grated high-lactose cheese",
+            "swap_r5_uc": "Finely grated mature cheddar (<0.1 g lactose/100 g) for double coverage",
+            "swap_r6_item": "Aromatics & Spice",
+            "swap_r6_orig": "Raw chunky chives/onion + cooked black pepper",
+            "swap_r6_uc": "Finely minced chives steamed under cheese + sweet paprika; black pepper at the table only",
+            "note_a_title": "☁️ Why Whipped Whites, Baking Powder & Potato Starch Stay Light",
+            "note_a_body": "Beating cold egg whites traps thousands of tiny air pockets, and baking powder gives a second lift once the batter hits the warm skillet. Trading 30 g of plain flour for potato starch softens the wheat chew so the thick pancake stays cloud-light and slices cleanly instead of turning heavy or rubbery as it cools.",
+            "note_b_title": "🍳 Why Pre-Searing Parówki & Covering Side 1 Prevents Soggy Centers",
+            "note_b_body": "Giving the peeled parówki slices a quick 1.5–2 minute dry sear and a blot on kitchen paper cooks out excess surface water and loose fat before they ever enter the batter—preventing soggy rings inside the pancake. Clamping on a tight lid for Side 1 traps gentle heat above the batter so the thick middle sets through evenly before the underside can over-brown.",
+            "note_c_title": "🌿 Gentle on the Gut, True to Polish Comfort",
+            "note_c_body": "Blanching, peeling, and deseeding the tomato strips out tough skins and seeds while keeping sweet tomato richness, Lactofree milk and aged cheddar cut lactose down to trace amounts, and clean-label parówki leave out carrageenan and harsh fillers. Mincing chives fine and letting them steam soft beneath melted cheese preserves classic Polish flavor without raw bite.",
+            "sec_reheat_title": "♨️ Reheating & Storage Guide",
+            "reheat_th_method": "Method",
+            "reheat_th_time": "Time & Heat",
+            "reheat_th_notes": "Results & Tips",
+            "reheat_r1_method": "Dry Covered Skillet (Best)",
+            "reheat_r1_time": "Low heat + 1 tsp water, lid ON, 3–4 min",
+            "reheat_r1_notes": "Drop 1 tsp water beside the slice before covering—gentle steam warms the center and re-melts cheddar without drying out the base.",
+            "reheat_r2_method": "Oven or Air Fryer",
+            "reheat_r2_time": "160°C for 4–5 min",
+            "reheat_r2_notes": "Warms multiple wedges evenly with lightly crisp edges; tent loosely with foil for the first 2 minutes if the cheese is already dark.",
+            "reheat_r3_method": "Fridge Storage",
+            "reheat_r3_time": "1–2 days airtight (2–4°C)",
+            "reheat_r3_notes": "Best enjoyed fresh from the pan for peak whipped-egg fluffiness; not recommended for freezing (lofty crumb goes flat and tomato weeps).",
+            "footer_text": "Open-Source Home Cookbook • High-Protein Polish Comfort & Gentle Digestion",
+            "footer_back": "Back to Cookbook Home →"
+        },
+        "pl": {
+            "meta_title": "Puszysty Placek z Parówką (Przyjazny dla WZJG)",
+            "meta_desc": "Puszysty domowy placek z parówką w wersji przyjaznej dla jelit (WZJG). Zrumienione parówki o czystym składzie, sparzony pomidor bez skórki i pestek, dojrzewający cheddar oraz 46,3 g białka w porcji.",
+            "nav_back": "← Powrót do przepisów",
+            "nav_link_cottage": "Zapiekanka Pasterska",
+            "nav_link_burritos": "Burrito Meal Prep",
+            "nav_link_curry": "Curry Japońskie",
+            "nav_link_tuna": "Makaron z Tuńczykiem",
+            "nav_link_placek": "Placek z Parówką",
+            "nav_link_napoli": "🍫 Mango Tango",
+            "nav_link_about": "O projekcie",
+            "badge_protein": "⚡ 46,3 g Białka / Porcję",
+            "badge_gut": "🌿 Przyjazny dla jelit (WZJG)",
+            "badge_time": "⏱️ ~25 min Łącznie",
+            "hero_title": "Puszysty Placek z Parówką (Przyjazny dla WZJG)",
+            "hero_subtitle": "Domowy klasyk na patelnię • Ubita piana z białek i optymalne mise en place",
+            "hero_desc": "Złocisty, puszysty jak chmurka polski placek z patelni, dopracowany z myślą o wrażliwych jelitach bez utraty domowego smaku. Delikatnie wmieszana piana z białek oraz skrobia ziemniaczana nadają miękki, lekki miękisz, przełożony podrumienionymi na suchej patelni parówkami o czystym składzie i zapieczony pod przykryciem ze sparzonym pomidorem bez skórki i pestek, drobno posiekanym szczypiorkiem oraz dojrzewającym cheddarem. Proporcje na <strong>2 sycące porcje obiadowe</strong> (lub <strong>4 lżejsze ćwiartki</strong>).",
+            "stat_portions_val": "2",
+            "stat_portions_lbl": "Porcje",
+            "stat_cals_val": "~884",
+            "stat_cals_lbl": "Kalorie / Porcję",
+            "stat_protein_val": "46,3 g",
+            "stat_protein_lbl": "Białko / Porcję",
+            "stat_fats_val": "39,1 g",
+            "stat_fats_lbl": "Tłuszcze / Porcję",
+            "stat_time_val": "~25 min",
+            "stat_time_lbl": "Czas całkowity",
+            "sec_ingredients_title": "🛒 Lista Składników",
+            "sec_ingredients_sub": "Skalowane na 2 sycące porcje obiadowe (lub 4 lżejsze kawałki) — 2 średnie placki (22–26 cm) albo 1 duży (28–30 cm). Kliknij składnik, aby go odhaczyć.",
+            "layer1_title": "Warstwa 1: Puszyste ciasto na żółtkach i skrobi",
+            "ing_flour_amt": "170 g",
+            "ing_flour_name": "Jasna mąka pszenna (typ 450/500 lub oczyszczona jasna orkiszowa)",
+            "ing_flour_note": "Niskobłonnikowa, całkowicie bez otrąb — łagodna dla wrażliwych jelit",
+            "ing_starch_amt": "30 g",
+            "ing_starch_name": "Skrobia ziemniaczana (mąka ziemniaczana) lub kukurydziana",
+            "ing_starch_note": "Zapewnia delikatny, miękki miękisz, bez gumowatości po przestudzeniu",
+            "ing_bp_amt": "1,5 łyżeczki (7 g)",
+            "ing_bp_name": "Proszek do pieczenia",
+            "ing_bp_note": "Lub 1 łyżeczka proszku + ¼ łyżeczki sody oczyszczonej, jeśli używasz kefiru albo jogurtu",
+            "ing_salt_amt": "½ łyżeczki (3 g)",
+            "ing_salt_name": "Drobna sól",
+            "ing_salt_note": "Szczyptę zostaw do ubicia białek, resztę wsyp do ciasta",
+            "ing_paprika_amt": "½ łyżeczki",
+            "ing_paprika_name": "Słodka papryka mielona (opcjonalnie do ciasta)",
+            "ing_paprika_note": "Łagodny aromat i ciepły kolor bez podrażniającej ostrości",
+            "ing_eggs_amt": "3 duże",
+            "ing_eggs_name": "Jajka, rozdzielone na zimno prosto z lodówki",
+            "ing_eggs_note": "Zimne łatwiej oddzielić bez pęknięcia żółtka; białka ubij dopiero w kroku 3",
+            "ing_milk_amt": "185 ml",
+            "ing_milk_name": "Mleko bezlaktozowe Arla Lactofree półtłuste",
+            "ing_milk_note": "Lub 150 ml mleka bezlaktozowego + 2 łyżki kefiru albo jogurtu greckiego 0%",
+            "ing_butter_amt": "10 g + 5 g",
+            "ing_butter_name": "Masło roztopione (do ciasta) + masło lub łagodna oliwa (na patelnię)",
+            "ing_butter_note": "10 g (~2 łyżeczki) lekko przestudzone do ciasta + 5 g (1 łyżeczka) do cienkiego posmarowania patelni",
+            "layer2_title": "Warstwa 2: Parówki o czystym składzie",
+            "ing_parowki_amt": "180 g (4 szt.)",
+            "ing_parowki_name": "Parówki drobiowe (kurczak/indyk) lub chude wieprzowe o czystym składzie",
+            "ing_parowki_note": "≥90–95% mięsa, bez karagenu (E407), bez fosforanów (E450–E452), najlepiej bez azotynów; obrane z osłonek i pokrojone w plasterki 4–5 mm",
+            "layer3_title": "Warstwa 3: Dodatki przyjazne dla WZJG",
+            "ing_tomato_amt": "1 duży (~140 g)",
+            "ing_tomato_name": "Dojrzały pomidor — sparzony 20–30 s, obrany i bez pestek",
+            "ing_tomato_note": "Pokrojony w cienkie plastry i dokładnie osuszony na podwójnym ręczniku papierowym, by nie rozmoczył placka",
+            "ing_cheddar_amt": "60 g",
+            "ing_cheddar_name": "Drobno starty dojrzewający ser cheddar (<0,1 g laktozy / 100 g)",
+            "ing_cheddar_note": "Drobne tarcie podwaja pokrycie przy mniejszej ilości sera; opcjonalnie pół na pół z dobrze osuszoną mozzarellą",
+            "ing_chives_amt": "10 g (1–2 łyżki)",
+            "ing_chives_name": "Drobno posiekany szczypiorek",
+            "ing_chives_note": "Łagodna zielona część (niski FODMAP); schowany pod serem mięknie delikatnie pod pokrywką",
+            "ing_topspice_amt": "½ łyżeczki",
+            "ing_topspice_name": "Słodka papryka + opcjonalnie szczypta suszonego majeranku",
+            "ing_topspice_note": "Do oprószenia wierzchu przed przykryciem; świeżo mielony czarny pieprz stawiaj wyłącznie na stół dla porcji bez WZJG",
+            "btn_reset": "↺ Zresetuj listę",
+            "btn_print": "🖨️ Drukuj przepis",
+            "sec_hardware_title": "📐 Rozmiar patelni i potrzebny sprzęt",
+            "hardware_intro": "Wybierz <strong>2 średnie placki</strong> (łatwiejsze przewracanie, lżejsze porcje) albo <strong>1 duży klasyczny placek</strong> zależnie od średnicy patelni.",
+            "hardware_option_a": "<strong>Wariant A (Polecany): 2 średnie placki (patelnia nieprzywierająca 22–26 cm + szczelna pokrywka)</strong><br>Cieńsza warstwa ciasta szybciej ścina się w środku bez przypalenia spodu, bez stresu zsuwa się na talerz do obrócenia i pozwala dopasować przyprawy osobno dla każdej porcji (czarny pieprz poza wersją WZJG).",
+            "hardware_option_b": "<strong>Wariant B (Tradycyjny): 1 duży placek (szeroka patelnia 28–30 cm + szczelna pokrywka)</strong><br>Klasyczne koło do krojenia na 4 trójkąty; wymaga 1–2 minut dłużej z każdej strony na małym ogniu oraz dużego płaskiego talerza (≥30 cm) do przewrócenia.",
+            "hardware_list_title": "Potrzebne akcesoria kuchenne:",
+            "hardware_list_body": "• <strong>Patelnia nieprzywierająca + szczelna pokrywka:</strong> Zatrzymuje delikatną parę, dzięki czemu puszysty środek dopieka się równomiernie.<br>• <strong>Płaski talerz obiadowy:</strong> Nieco szerszy od patelni, do czystego i spokojnego obrócenia placka.<br>• <strong>Dwie miski + mikser lub rózga:</strong> Duża sucha miska na ciasto oraz idealnie czysta, odtłuszczona miska metalowa lub szklana na białka.<br>• <strong>Drobne akcesoria:</strong> Silikonowa szpatułka, pędzelek, czajnik + kubek do sparzenia pomidora oraz wykałaczka lub patyczek do szaszłyków.",
+            "sec_nutrition_title": "📊 Wartości Odżywcze i Makroskładniki",
+            "nutrition_intro": "Na porcję (<strong>1 z 2 sycących połówek obiadowych</strong>, ~380 g po usmażeniu). Podział na <strong>4 lżejsze trójkąty</strong> daje ~442 kcal i 23,1 g białka w kawałku.",
+            "nutr_th_metric": "Składnik",
+            "nutr_th_val": "Na porcję (1/2)",
+            "macro_lbl_cals": "Kalorie (cały placek: 1 768 kcal)",
+            "macro_val_cals": "884 kcal",
+            "macro_lbl_protein": "Białko",
+            "macro_val_protein": "46,3 g (21,0% kcal)",
+            "macro_lbl_fats": "Tłuszcze",
+            "macro_val_fats": "39,1 g (39,8% kcal)",
+            "macro_lbl_carbs": "Węglowodany",
+            "macro_val_carbs": "83,8 g (37,9% kcal)",
+            "macro_lbl_fiber": "Błonnik pokarmowy (niski)",
+            "macro_val_fiber": "3,3 g",
+            "nutrition_note": "💡 Wyliczono dla 180 g drobiowych parówek o czystym składzie (4 szt.), 185 ml mleka Arla Lactofree półtłustego, 60 g dojrzewającego cheddara oraz 15 g masła łącznie. Zwykłe parówki wieprzowe dodają zwykle ok. 15–20 g tłuszczu na całą partię (~7,5–10 g na porcję).",
+            "sec_mise_title": "🧭 Optymalne Mise en Place (4 Stanowiska i 10-Min Plan)",
+            "mise_intro": "Ubita piana z białek opada, gdy czeka na blacie, a po odwróceniu na drugą stronę dodatki muszą trafić na placek w ~20 sekund, zanim spód się przypiecze. Przygotowanie czterech stanowisk pozwala ciastu odpocząć przez 10 minut bez żadnego przestoju.",
+            "mise_stations_title": "4 Stanowiska Robocze (Odhaczaj po Przygotowaniu)",
+            "st1_lbl": "Stanowisko 1",
+            "st1_title": "Miska sucha",
+            "st1_note": "Wymieszaj rózgą w dużej misce 170 g mąki, 30 g skrobi ziemniaczanej, 1,5 łyżeczki proszku do pieczenia, sól (bez szczypty) i opcjonalnie ½ łyżeczki słodkiej papryki.",
+            "st2_lbl": "Stanowisko 2",
+            "st2_title": "Zimne jajka (rozdzielone)",
+            "st2_note": "Rozdziel 3 zimne jajka: żółtka wrzuć do dzbanka ze 185 ml mleka bezlaktozowego i 10 g przestudzonego masła; białka wlej do idealnie czystej, suchej i odtłuszczonej miski ze szczyptą soli (NIE ubijaj jeszcze).",
+            "st3_lbl": "Stanowisko 3",
+            "st3_title": "Talerz dodatków przy kuchence",
+            "st3_note": "Sparzony, obrany, wydrążony i cienko pokrojony pomidor rozłożony na podwójnym ręczniku papierowym; 60 g drobno startego cheddara; 10 g drobno posiekanego szczypiorku; łyżeczka z ½ łyżeczki słodkiej papryki (pieprz zostaw na stole).",
+            "st4_lbl": "Stanowisko 4",
+            "st4_title": "Strefa parówek i obracania",
+            "st4_note": "Obrane parówki pokrojone w plasterki 4–5 mm + talerzyk z ręcznikiem papierowym; patelnia + szczelna pokrywka + płaski szeroki talerz + silikonowa szpatułka + tłuszcz z pędzelkiem + wykałaczka.",
+            "mise_timeline_title": "10-Minutowy Plan Bez Przestojów",
+            "mise_th_time": "Czas",
+            "mise_th_action": "Czynność",
+            "mise_r1_time": "Min 0–2",
+            "mise_r1_act": "Wstaw wodę w czajniku → obierz i pokrój parówki (4–5 mm), drobno zetrzyj ser, drobno posiekaj szczypiorek.",
+            "mise_r2_time": "Min 2–4",
+            "mise_r2_act": "Natnij X na spodzie pomidora, sparz 20–30 s, przelej zimną wodą, obierz, usuń pestki, pokrój cienko i odsącz na podwójnym ręczniku papierowym.",
+            "mise_r3_time": "Min 4–5",
+            "mise_r3_act": "Wlej mieszankę żółtek, mleka i masła do suchej miski i wymieszaj do gładkiej wstążki → zacznij 10-minutowy odpoczynek ciasta (mąka i skrobia chłoną płyn bez grudek).",
+            "mise_r4_time": "Min 5–7",
+            "mise_r4_act": "Podsmaż plasterki parówek na suchej patelni (1,5–2 min), osusz na ręczniku papierowym i przetrzyj patelnię do czysta.",
+            "mise_r5_time": "Min 7–10",
+            "mise_r5_act": "Ubij białka na lśniącą, średnio-sztywną pianę (miękko zagięty czubek, nie sucha ani grudkowata).",
+            "mise_r6_time": "Min 10",
+            "mise_r6_act": "Delikatnie wmieszaj pianę do odpoczętego ciasta w dwóch partiach → wlej od razu na lekko rozgrzaną patelnię na małym-średnim ogniu.",
+            "sec_method_title": "🔥 Smażenie Krok po Kroku",
+            "step1_title": "Połączenie i odpoczynek bazy żółtkowej (10 min)",
+            "step1_p1": "Wlej roztrzepane żółtka ze 185 ml mleka Lactofree i 10 g przestudzonego masła do suchej miski. Wymieszaj delikatnie rózgą tylko do gładkości bez suchych kieszonek — nie ubijaj zbyt długo. Przykryj lekko i odstaw na <strong>10 minut</strong> na czas smażenia parówek.",
+            "step1_cue": "🛑 <strong>Test konsystencji:</strong> Odstane ciasto powinno spływać z rózgi gładką, dość gęstą wstążką bez grudek mąki.",
+            "step2_title": "Podsmażenie i odsączenie parówek (1,5–2 min)",
+            "step2_p1": "Rozgrzej suchą patelnię nieprzywierającą na średnim ogniu. Rozłóż obrane plasterki parówek (4–5 mm) w jednej warstwie i podsmaż przez <strong>1,5–2 minuty</strong>, raz przerzucając, aż brzegi lekko się zarumienią. Przełóż na ręcznik papierowy do odsączenia nadmiaru tłuszczu i przetrzyj patelnię papierem.",
+            "step2_cue": "💡 <strong>Wskazówka:</strong> Szukaj lekko zarumienionych krawędzi i suchej powierzchni plasterków — dzięki temu parówki nie puszczą tłuszczu ani wody do wnętrza placka.",
+            "step3_title": "Ubijanie białek i delikatne mieszanie w dwóch partiach",
+            "step3_p1": "Ubij 3 zimne białka ze szczyptą soli w odtłuszczonej misce na lśniącą, <strong>średnio-sztywną pianę</strong> (po wyjęciu mieszadeł piana stoi pewnie z lekko wygiętym czubkiem — zatrzymaj mikser, zanim stanie się matowa i grudkowata).",
+            "step3_p2": "Wmieszaj <strong>jedną trzecią</strong> piany do odstanej bazy, żeby ją rozluźnić, a potem delikatnie wmieszaj pozostałe <strong>dwie trzecie</strong> silikonową szpatułką ruchami od dna ku górze, tylko do połączenia.",
+            "step3_fallback": "<em>Szybki wariant bez ubijania:</em> Gdy się spieszysz, roztrzep 3 całe jajka ze 150 ml mleka + 50 ml gazowanej wody mineralnej — placek wyjdzie niższy, ale szybki i delikatny.",
+            "step3_cue": "🛑 <strong>Test konsystencji:</strong> Gotowe ciasto powinno być lekkie jak mus i układać się miękkimi fałdami na szpatułce zamiast rozpływać się w rzadki płyn.",
+            "step4_title": "Smażenie 1. strony — pod przykryciem, mały-średni ogień (4–6 min)",
+            "step4_p1": "Ustaw przetartą patelnię na <strong>małym-średnim ogniu</strong> i muśnij cieniutko pędzelkiem masłem lub łagodną oliwą (2,5 g / ½ łyżeczki na średni placek lub 5 g na duży). Od razu wlej ciasto, równomiernie rozłóż podsmażone plasterki parówek na wierzchu i <strong>szczelnie przykryj pokrywką</strong>.",
+            "step4_p2": "Zrób <strong>pierwszą kontrolę w 4. minucie</strong> (w 5. dla dużego placka): smaż łącznie <strong>4–6 minut</strong> przy średnich plackach 22–26 cm albo <strong>6–8 minut</strong> przy dużym placku 28–30 cm.",
+            "step4_cue": "💡 <strong>Wskazówka:</strong> Placek jest gotowy do obrócenia, gdy brzegi są matowe i ścięte, bąbelki wokół parówek już nie falują przy poruszeniu patelnią, a podważony brzeg od spodu ma równy złocisto-bursztynowy kolor.",
+            "step5_title": "Czyste obrócenie na talerzu i nałożenie dodatków (~20 s)",
+            "step5_p1": "Zsuń placek łagodnie na szeroki płaski talerz parówkami do góry. Przykryj go odwróconą do góry dnem patelnią, chwyć pewnie przez rękawice lub ściereczki i płynnym ruchem obróć całość tak, by zrumieniony spód znalazł się na górze patelni.",
+            "step5_p2": "Zmniejsz ogień na <strong>mały</strong> i sprawnie ułóż dodatki ze Stanowiska 3: rozłóż dobrze osuszone plastry obranego pomidora, posyp drobno posiekanym szczypiorkiem prosto na gorący placek (zmięknie pod serem), przykryj drobno startym cheddarem i oprósz słodką papryką (oraz opcjonalnie majerankiem).",
+            "step5_cue": "✨ <strong>Smak:</strong> Słodka papryka daje głęboki kolor i łagodne ciepło bez drażnienia żołądka; świeżo mielony czarny pieprz podawaj wyłącznie na stół do porcji bez WZJG.",
+            "step6_title": "Smażenie 2. strony — pod przykryciem, mały ogień i 2 min odpoczynku (3–5 min)",
+            "step6_p1": "Ponownie przykryj <strong>szczelną pokrywką</strong> na <strong>małym ogniu</strong>. Zrób <strong>wczesną kontrolę w 3. minucie</strong> (w 4. dla dużego placka): smaż łącznie <strong>3–5 minut</strong> przy średnich plackach lub <strong>5–6 minut</strong> przy dużym, aż ser całkowicie się roztopi, a spód ładnie przyrumieni.",
+            "step6_p2": "Zsuń na deskę i odstaw na <strong>2 minuty poza palnikiem</strong> przed pokrojeniem na połówki lub trójkąty, żeby delikatny miękisz ustabilizował się przy krojeniu.",
+            "step6_cue": "🛑 <strong>Test konsystencji:</strong> Ser tworzy gładką, roztopioną warstwę, środek lekko sprężynuje pod delikatnym dotknięciem palca, a wykałaczka wbita w środek wychodzi czysta bez surowego ciasta.",
+            "sec_uc_title": "🌿 Zamienniki przyjazne dla WZJG i notatki kulinarne",
+            "swap_th_item": "Element",
+            "swap_th_orig": "Wersja klasyczna",
+            "swap_th_uc": "Ulepszenie dla WZJG",
+            "swap_r1_item": "Parówki",
+            "swap_r1_orig": "Zwykłe parówki wieprzowe (w osłonce, z zagęstnikami i fosforanami)",
+            "swap_r1_uc": "≥90–95% mięsa drobiowego lub chudej wieprzowiny, bez osłonek, zero E407/fosforanów, podsmażone i odsączone",
+            "swap_r2_item": "Mleko",
+            "swap_r2_orig": "Zwykłe mleko krowie",
+            "swap_r2_uc": "Mleko bezlaktozowe Arla Lactofree półtłuste (lub + 2 łyżki kefiru / jogurtu 0%)",
+            "swap_r3_item": "Baza mączna",
+            "swap_r3_orig": "Sama zwykła mąka pszenna",
+            "swap_r3_uc": "Jasna mąka niskobłonnikowa + 30 g skrobi ziemniaczanej dla lekkiego, miękkiego miękiszu",
+            "swap_r4_item": "Pomidor",
+            "swap_r4_orig": "Surowe plastry ze skórką i pestkami",
+            "swap_r4_uc": "Sparzony 20–30 s, obrany ze skórki, bez pestek, cienko pokrojony i osuszony na papierze",
+            "swap_r5_item": "Ser",
+            "swap_r5_orig": "Grubo tarty ser o wyższej zawartości laktozy",
+            "swap_r5_uc": "Drobno starty dojrzewający cheddar (<0,1 g laktozy/100 g) dla podwójnego pokrycia",
+            "swap_r6_item": "Zioła i przyprawy",
+            "swap_r6_orig": "Grubo cięta cebula/szczypiorek + czarny pieprz na patelni",
+            "swap_r6_uc": "Drobno posiekany szczypiorek zmiękczony pod serem + słodka papryka; pieprz tylko przy stole",
+            "note_a_title": "☁️ Dlaczego białka, proszek i skrobia ziemniaczana dają lekki placek",
+            "note_a_body": "Ubijanie zimnych białek zamyka tysiące drobnych pęcherzyków powietrza, a proszek do pieczenia daje drugie uniesienie na ciepłej patelni. Zamiana 30 g zwykłej mąki na skrobię ziemniaczaną łagodzi sprężystość glutenu, dzięki czemu gruby placek pozostaje puszysty jak biszkopt i nie robi się gumowaty podczas stygnięcia.",
+            "note_b_title": "🍳 Dlaczego obsmażenie parówek i pokrywka chronią przed surowym środkiem",
+            "note_b_body": "Krótkie podsmażenie obranych parówek na suchej patelni przez 1,5–2 minuty oraz odsączenie na ręczniku papierowym usuwa nadmiar wody i wolnego tłuszczu, zanim trafią do ciasta — w środku nie robią się mokre kieszenie. Szczelna pokrywka przy pierwszej stronie zatrzymuje łagodną parę nad plackiem, więc gruby środek ścina się równomiernie, zanim spód zdąży się przypalić.",
+            "note_c_title": "🌿 Łagodny dla jelit, wierny polskiemu smakowi",
+            "note_c_body": "Sparzenie, obranie i usunięcie pestek z pomidora eliminuje twarde skórki i nasiona przy zachowaniu pełnej słodyczy, mleko bezlaktozowe i dojrzewający cheddar ograniczają laktozę do śladowych ilości, a parówki o czystym składzie omijają karagen i ciężkie wypełniacze. Drobno posiekany szczypiorek zmiękczony pod roztopionym serem daje klasyczny aromat bez ostrego gryzienia.",
+            "sec_reheat_title": "♨️ Odgrzewanie i przechowywanie",
+            "reheat_th_method": "Metoda",
+            "reheat_th_time": "Czas i temperatura",
+            "reheat_th_notes": "Efekt i wskazówki",
+            "reheat_r1_method": "Patelnia pod przykryciem (najlepsza)",
+            "reheat_r1_time": "Mały ogień + 1 łyżeczka wody, pokrywka, 3–4 min",
+            "reheat_r1_notes": "Wlej 1 łyżeczkę wody obok kawałka i przykryj — delikatna para rozgrzewa środek i topi cheddar ponownie bez wysuszania spodu.",
+            "reheat_r2_method": "Piekarnik lub Air Fryer",
+            "reheat_r2_time": "160°C przez 4–5 min",
+            "reheat_r2_notes": "Równomiernie podgrzewa kilka trójkątów naraz z lekko chrupiącymi brzegami; przy ciemnym serze przykryj luźno folią na pierwsze 2 minuty.",
+            "reheat_r3_method": "Przechowywanie w lodówce",
+            "reheat_r3_time": "1–2 dni w szczelnym pojemniku (2–4°C)",
+            "reheat_r3_notes": "Najlepszy prosto z patelni dla pełnej puszystości piany z białek; mrożenie nie jest zalecane (puszyste ciasto siada, a pomidor puszcza wodę).",
+            "footer_text": "Domowa Książka Kucharska • Wysokobiałkowy Komfort i Łagodne Trawienie",
+            "footer_back": "Powrót do strony głównej →"
+        }
+    };
+
+    function setLanguage(lang) {
+        if (!translations[lang]) return;
+
+        document.documentElement.lang = lang;
+        try {
+            localStorage.setItem('cookbook_lang', lang);
+            localStorage.setItem('placek_parowka_lang', lang);
+        } catch (e) {}
+
+        const btnEn = document.getElementById('btn-en');
+        const btnPl = document.getElementById('btn-pl');
+        if (btnEn && btnPl) {
+            btnEn.classList.toggle('active', lang === 'en');
+            btnEn.setAttribute('aria-pressed', lang === 'en');
+            btnPl.classList.toggle('active', lang === 'pl');
+            btnPl.setAttribute('aria-pressed', lang === 'pl');
+        }
+
+        if (translations[lang].meta_title) {
+            document.title = translations[lang].meta_title;
+        }
+        const metaDesc = document.querySelector('meta[name="description"]');
+        if (metaDesc && translations[lang].meta_desc) {
+            metaDesc.setAttribute('content', translations[lang].meta_desc);
+        }
+
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+            const key = el.getAttribute('data-i18n');
+            if (translations[lang][key] !== undefined) {
+                el.textContent = translations[lang][key];
+            }
+        });
+
+        document.querySelectorAll('[data-i18n-html]').forEach(el => {
+            const key = el.getAttribute('data-i18n-html');
+            if (translations[lang][key] !== undefined) {
+                el.innerHTML = translations[lang][key];
+            }
+        });
+    }
+
+    function toggleCheck(el, evt) {
+        const checkbox = el.querySelector('input[type="checkbox"]');
+        if (!checkbox) return;
+        if (evt && evt.target === checkbox) {
+            el.classList.toggle('checked', checkbox.checked);
+            return;
+        }
+        checkbox.checked = !checkbox.checked;
+        el.classList.toggle('checked', checkbox.checked);
+    }
+
+    function clearChecks() {
+        document.querySelectorAll('.ingredient-item').forEach(item => {
+            item.classList.remove('checked');
+            const checkbox = item.querySelector('input[type="checkbox"]');
+            if (checkbox) checkbox.checked = false;
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        let savedLang = null;
+        try {
+            savedLang = localStorage.getItem('cookbook_lang') || localStorage.getItem('placek_parowka_lang') || localStorage.getItem('cottage_pie_lang');
+        } catch (e) {}
+
+        const browserLang = (navigator.language && navigator.language.startsWith('pl')) ? 'pl' : 'en';
+        setLanguage(savedLang || browserLang);
+    });
+</script>
+
+</body>
+</html>
